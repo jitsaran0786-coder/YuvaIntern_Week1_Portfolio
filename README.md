@@ -1,13 +1,11 @@
-# YuvaIntern – Week 1 Portfolio Website
+# YuvaIntern – Portfolio Website
 
 ## About the Project
-This is a personal portfolio website created as part of the YuvaIntern Web Development Internship (Week 1).
-
-## Objective
-To build a multi-section webpage using HTML5 and understand the basic structure of HTML elements.
+A personal portfolio website created as part of the YuvaIntern Web Development Internship.
 
 ## Technologies Used
 - HTML5
+- CSS3
 - Visual Studio Code
 
 ## Website Sections
@@ -15,30 +13,30 @@ To build a multi-section webpage using HTML5 and understand the basic structure 
 - Navigation Menu
 - About Me
 - Skills
-- Projects (3 Project Cards)
+- Projects
 - Contact Form
 - Footer
 
-## HTML Concepts Used
-- HTML Tags
-- HTML Attributes
-- Semantic Elements
-- Images with Alt Text
-- Forms and Input Fields
-- Navigation Links
+## Week 1 – Build the Page Structure
+Created the portfolio webpage using HTML5 and semantic elements.
+
+## Week 2 – Style It with CSS
+Added CSS styling to improve the website's appearance.
+
+### CSS Features
+- Background colors and typography
+- Navigation hover effects
+- Styled sections and project cards
+- Contact form styling
+- Flexbox layout
+- Responsive design using media queries
 
 ## Projects Included
 1. URL Shortener
 2. Event Registration System
 3. File Converter & Compressor
 
-## Learning Resource
-[MDN HTML Basics](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content)
-
 ## Author
 Saran Jit
 
 Web Development Intern – YuvaIntern
-
-## Internship Task
-Week 1: Build the Page Structure
